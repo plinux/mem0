@@ -23,6 +23,7 @@ class VectorStoreConfig(BaseModel):
         "upstash_vector": "UpstashVectorConfig",
         "azure_ai_search": "AzureAISearchConfig",
         "azure_mysql": "AzureMySQLConfig",
+        "mysql_vector": "MySQLVectorConfig",
         "redis": "RedisDBConfig",
         "valkey": "ValkeyConfig",
         "databricks": "DatabricksConfig",
